@@ -10,7 +10,7 @@
 <main>
 <p class="limbi"><a href="../ro/">Română</a> · <a href="../en/" aria-current="page">English</a> · <a href="../es/">Español</a></p>
 <h1>Numin Privacy Policy</h1>
-<p class="data">Last updated: October 23, 2026</p>
+<p class="data">Last updated: December 8, 2026</p>
 
 <p>Numin is a workbook for spiritual practices: dowsing, prayers, Reiki, numerology, horoscope
 and a planner. This page explains what data the app uses, where it is kept and who receives it.
@@ -24,10 +24,11 @@ request about your data, write to
 <h2>In short</h2>
 <ul>
 <li>Everything you enter in the app stays on your phone. There is no account, no server of ours and no syncing.</li>
-<li>The only outside service is RevenueCat, used for the subscription. It receives an anonymous
-identifier and your store purchases, not what you keep in the app.</li>
+<li>The app uses two outside services: RevenueCat, for the subscription, and Sentry, for error
+reports. Neither receives what you keep in the app.</li>
 <li>The app has no ads, uses no analytics tools and does not track what you do in it.</li>
-<li>Data leaves your phone only when you send it yourself, by sharing or exporting.</li>
+<li>What you write leaves your phone only when you send it yourself, by sharing or exporting. When
+the app hits an error, a technical report without your data is sent; you can turn it off in Settings.</li>
 </ul>
 
 <h2>The data you enter</h2>
@@ -63,6 +64,25 @@ covered by the store's policy: <a href="https://policies.google.com/privacy">Goo
 <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
 <p>The legal basis is the performance of the subscription contract you enter into when you buy.</p>
 
+<h2>Error reports and Sentry</h2>
+<p>When the app hits an error or closes unexpectedly, it sends a technical report to
+<a href="https://sentry.io/">Sentry</a> (Functional Software, Inc.), so that we can find and fix the
+problem. Reports are stored on Sentry's servers in the European Union (Germany). A report
+contains:</p>
+<ul>
+<li>the stack trace: the type of error, the technical message and the place in the app's code where
+it happened;</li>
+<li>the phone model and the Android or iOS version;</li>
+<li>the app version and whether it is a test or a published build.</li>
+</ul>
+<p>The report contains nothing you write in the app (people, measurements, contacts, prayers,
+planner, profile), no screenshots, no tracking of what you do in the app and no identifier of
+yours. Sentry processes reports on our behalf; data travels encrypted, over HTTPS. The details are
+in <a href="https://sentry.io/privacy/">Sentry's privacy policy</a>.</p>
+<p>Reports are on by default. You turn them off under "More → Settings → Error reports", with
+immediate effect. The legal basis is our legitimate interest in keeping the app working, and
+turning it off in Settings is your right to object.</p>
+
 <h2>Permissions</h2>
 <ul>
 <li><strong>Contacts</strong> - only when you tap to import a contact into your practice. The app reads
@@ -71,16 +91,19 @@ decline, you can type the details by hand.</li>
 <li><strong>Notifications and alarms</strong> - for planner reminders. They are scheduled on the phone
 and do not go through any server.</li>
 <li><strong>Run at startup</strong> - so reminders are rescheduled after a restart.</li>
-<li><strong>Internet</strong> - only to talk to RevenueCat and the store.</li>
+<li><strong>Internet</strong> - only to talk to RevenueCat and the store, and to send error reports to Sentry.</li>
 </ul>
 <p>When you add an event to your calendar, the app opens the phone's calendar with the details
 filled in; you save it there yourself.</p>
 
 <h2>When you send data elsewhere</h2>
-<p>You can share a result (by email, WhatsApp or another app) and export your data to a
+<p>You can share a result through the app you choose, after seeing exactly the text that will be
+sent; the person's name is included only if you tick it. You can also export your data to a
 <code>.numin</code> file. In both cases you choose what you send and to whom. Once sent, the data is
-with the recipient and we cannot take it back. The export has an option that leaves out personal
-details.</p>
+with the recipient and we cannot take it back. The export has a “Reduced personal data” option:
+names become initials and phone, email and date of birth are left out, but initials, dates, values
+and texts you wrote can still help someone recognise the person. The file has no encryption of its
+own.</p>
 
 <h2>Backup</h2>
 <p>The app does not back up automatically and does not move its data to another phone. If you
@@ -90,17 +113,26 @@ yourself from “More → Import / Export”, which is part of Premium.</p>
 <h2>How long data is kept and how to delete it</h2>
 <ul>
 <li>App data stays on your phone until you delete it in the app, uninstall the app, or clear its
-data in the phone settings.</li>
+data in the phone settings. A person deleted from your Practice goes together with their history,
+events and reminders.</li>
 <li>Subscription data stays with RevenueCat as long as needed to keep a record of purchases. To
 have it deleted, write to us at the address above and include the order number from the store's
-email (on Google Play it starts with “GPA.”), so we can find the record. Without it we have no way
-to know which anonymous identifier is yours.</li>
+email (on Google Play it starts with “GPA.”) or the subscription code from the app (“More → Legal →
+Your data requests”), so we can find the record. Without one of them we have no way to know which
+anonymous identifier is yours. The order number works even after you uninstall the app. Deletion
+at RevenueCat does not cancel the subscription: you cancel it yourself in the store.</li>
+<li>Error reports stay with Sentry for at most 90 days, then are deleted automatically. They carry
+no identifier of yours, so we cannot link them to you.</li>
 </ul>
 
 <h2>Your rights</h2>
 <p>You have the right to access, correct or delete your data, to restrict its processing and to
-object to it. For data kept only on your phone, you exercise these rights directly in the app.
-For data held by RevenueCat, write to us. If you are not satisfied with the answer, you can
+object to it. For data kept only on your phone, you exercise these rights directly in the app,
+including on Free: there the history shows each person's last 5 saves, and older ones stay on
+the phone and are deleted with the person. For data held by RevenueCat, write to us with the order number or the
+subscription code; the button in “More → Legal → Your data requests” opens a prepared email. We
+answer within one month; if the request is complex, this can be extended by two more months and we
+tell you why within the first month. If you are not satisfied with the answer, you can
 complain to the data protection authority in your country; in Romania that is ANSPDCP
 (<a href="https://www.dataprotection.ro/">dataprotection.ro</a>).</p>
 

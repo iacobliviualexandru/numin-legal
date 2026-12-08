@@ -10,7 +10,7 @@
 <main>
 <p class="limbi"><a href="../ro/" aria-current="page">Română</a> · <a href="../en/">English</a> · <a href="../es/">Español</a></p>
 <h1>Politica de confidențialitate a aplicației Numin</h1>
-<p class="data">Ultima actualizare: 23 octombrie 2026</p>
+<p class="data">Ultima actualizare: 8 decembrie 2026</p>
 
 <p>Numin este un carnet de lucru pentru practici spirituale: radiestezie, rugăciuni, Reiki,
 numerologie, horoscop și o agendă. Pagina asta spune ce date folosește aplicația, unde stau și
@@ -24,10 +24,11 @@ cerere legată de datele tale scrie la
 <h2>Pe scurt</h2>
 <ul>
 <li>Tot ce scrii în aplicație rămâne pe telefonul tău. Nu există cont, server al nostru sau sincronizare.</li>
-<li>Singurul serviciu extern este RevenueCat, folosit pentru abonament. Primește un identificator
-anonim și cumpărăturile din magazin, nu conținutul aplicației.</li>
+<li>Aplicația folosește două servicii externe: RevenueCat, pentru abonament, și Sentry, pentru
+rapoartele de erori. Niciunul nu primește conținutul aplicației.</li>
 <li>Aplicația nu are reclame, nu folosește instrumente de analiză și nu urmărește ce faci în ea.</li>
-<li>Datele pleacă de pe telefon doar când le trimiți tu, prin partajare sau prin export.</li>
+<li>Ce scrii pleacă de pe telefon doar când trimiți tu, prin partajare sau prin export. Când aplicația
+dă o eroare, pleacă un raport tehnic fără datele tale, pe care îl poți opri din Setări.</li>
 </ul>
 
 <h2>Datele pe care le scrii tu</h2>
@@ -65,6 +66,24 @@ sine e supusă politicii magazinului:
 <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
 <p>Temeiul este executarea contractului de abonament pe care îl încheii când cumperi.</p>
 
+<h2>Rapoartele de erori și Sentry</h2>
+<p>Când aplicația dă o eroare sau se închide neașteptat, trimite un raport tehnic la
+<a href="https://sentry.io/">Sentry</a> (Functional Software, Inc.), ca să putem găsi și repara
+problema. Rapoartele se păstrează pe serverele Sentry din Uniunea Europeană (Germania). Un raport
+conține:</p>
+<ul>
+<li>stiva erorii: tipul erorii, mesajul tehnic și locul din codul aplicației unde a apărut;</li>
+<li>modelul telefonului și versiunea Android sau iOS;</li>
+<li>versiunea aplicației și dacă e o versiune de test sau publicată.</li>
+</ul>
+<p>Raportul nu conține nimic din ce scrii în aplicație (persoane, măsurători, contacte, rugăciuni,
+agendă, profil), nu conține capturi de ecran, nu urmărește ce faci în aplicație și nu poartă un
+identificator al tău. Sentry prelucrează rapoartele în numele nostru; datele pleacă criptat, prin
+HTTPS. Detaliile sunt în <a href="https://sentry.io/privacy/">politica de confidențialitate Sentry</a>.</p>
+<p>Rapoartele sunt pornite implicit. Le oprești din „Altele → Setări → Rapoarte de erori”, cu efect
+imediat. Temeiul este interesul nostru legitim de a ține aplicația funcțională, iar oprirea din
+Setări este dreptul tău de opoziție.</p>
+
 <h2>Permisiunile cerute</h2>
 <ul>
 <li><strong>Contacte</strong> - doar când apeși pe importul unui contact în cabinet. Aplicația citește
@@ -73,16 +92,19 @@ Dacă refuzi, poți scrie datele de mână.</li>
 <li><strong>Notificări și alarme</strong> - pentru mementourile din agendă. Sunt programate pe telefon;
 nu trec prin niciun server.</li>
 <li><strong>Pornirea telefonului</strong> - ca mementourile să fie reprogramate după o repornire.</li>
-<li><strong>Internet</strong> - doar pentru legătura cu RevenueCat și cu magazinul.</li>
+<li><strong>Internet</strong> - doar pentru legătura cu RevenueCat, cu magazinul și pentru rapoartele de erori trimise la Sentry.</li>
 </ul>
 <p>Când adaugi un eveniment în calendar, aplicația deschide calendarul telefonului cu datele
 completate; îl salvezi tu, acolo.</p>
 
 <h2>Când trimiți date mai departe</h2>
-<p>Poți partaja un rezultat (pe e-mail, WhatsApp sau altă aplicație) și poți exporta datele
-într-un fișier <code>.numin</code>. În ambele cazuri tu alegi ce trimiți și cui. Odată trimise, datele
-sunt la destinatar și nu mai pot fi retrase de noi. Exportul are o opțiune care scoate datele
-personale.</p>
+<p>Poți partaja un rezultat prin aplicația pe care o alegi tu, după ce vezi exact textul care
+pleacă; numele persoanei intră doar dacă îl bifezi. Poți exporta datele și într-un fișier
+<code>.numin</code>. În ambele cazuri tu alegi ce trimiți și cui. Odată trimise, datele sunt la
+destinatar și nu mai pot fi retrase de noi. Exportul are opțiunea „Date personale reduse”: numele
+devin inițiale, iar telefonul, e-mailul și data nașterii nu pleacă, dar inițialele, datele,
+valorile și textele scrise de tine pot ajuta pe cineva să recunoască persoana. Fișierul nu are
+criptare proprie.</p>
 
 <h2>Backup</h2>
 <p>Aplicația nu face backup automat și nu își mută datele pe alt telefon. Dacă pierzi telefonul
@@ -92,17 +114,26 @@ sau dezinstalezi aplicația, datele se pierd. Singura copie este exportul pe car
 <h2>Cât păstrăm datele și cum le ștergi</h2>
 <ul>
 <li>Datele din aplicație stau pe telefon până le ștergi tu, din aplicație, sau până dezinstalezi
-aplicația ori îi ștergi datele din setările telefonului.</li>
+aplicația ori îi ștergi datele din setările telefonului. O persoană ștearsă din Cabinet pleacă
+împreună cu istoricul, evenimentele și mementourile ei.</li>
 <li>Datele de abonament stau la RevenueCat cât e nevoie pentru evidența cumpărăturilor. Dacă vrei
 să fie șterse, scrie-ne la adresa de mai sus și trimite numărul comenzii din e-mailul de la
-magazin (pe Google Play începe cu „GPA.”), ca să găsim înregistrarea. Fără el nu avem cum să știm
-care identificator anonim e al tău.</li>
+magazin (pe Google Play începe cu „GPA.”) sau codul de abonament din aplicație („Altele → Legal →
+Cererile tale privind datele”), ca să găsim înregistrarea. Fără unul dintre ele nu avem cum să
+știm care identificator anonim e al tău. Numărul comenzii merge și după ce ai dezinstalat
+aplicația. Ștergerea de la RevenueCat nu anulează abonamentul: îl anulezi tu din magazin.</li>
+<li>Rapoartele de erori stau la Sentry cel mult 90 de zile, apoi se șterg singure. Nu au un
+identificator al tău, deci nu le putem lega de tine.</li>
 </ul>
 
 <h2>Drepturile tale</h2>
 <p>Ai dreptul să ceri acces la datele tale, corectarea sau ștergerea lor, restricționarea
 prelucrării și să te opui ei. Pentru datele care stau doar pe telefon le exerciți direct în
-aplicație. Pentru cele de la RevenueCat ne scrii. Dacă nu ești mulțumit de răspuns, poți depune o
+aplicație, inclusiv pe Free: acolo istoricul arată ultimele 5 salvări ale fiecărei persoane, iar
+cele mai vechi rămân pe telefon și se șterg odată cu persoana. Pentru cele de la RevenueCat ne scrii, cu numărul comenzii sau codul
+de abonament; butonul din „Altele → Legal → Cererile tale privind datele” deschide un e-mail
+pregătit. Îți răspundem în cel mult o lună; dacă cererea e complicată, termenul se poate prelungi
+cu încă două luni și îți spunem de ce în prima lună. Dacă nu ești mulțumit de răspuns, poți depune o
 plângere la autoritatea de protecție a datelor din țara ta; în România, aceasta este ANSPDCP
 (<a href="https://www.dataprotection.ro/">dataprotection.ro</a>).</p>
 

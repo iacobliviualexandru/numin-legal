@@ -10,7 +10,7 @@
 <main>
 <p class="limbi"><a href="../ro/">Română</a> · <a href="../en/">English</a> · <a href="../es/" aria-current="page">Español</a></p>
 <h1>Política de privacidad de Numin</h1>
-<p class="data">Última actualización: 23 de octubre de 2026</p>
+<p class="data">Última actualización: 8 de diciembre de 2026</p>
 
 <p>Numin es un cuaderno de trabajo para prácticas espirituales: radiestesia, oraciones, Reiki,
 numerología, horóscopo y una agenda. Esta página explica qué datos usa la aplicación, dónde se
@@ -24,10 +24,11 @@ solicitud sobre tus datos, escribe a
 <h2>En resumen</h2>
 <ul>
 <li>Todo lo que escribes en la aplicación se queda en tu teléfono. No hay cuenta, ni servidor nuestro, ni sincronización.</li>
-<li>El único servicio externo es RevenueCat, usado para la suscripción. Recibe un identificador
-anónimo y tus compras en la tienda, no el contenido de la aplicación.</li>
+<li>La aplicación usa dos servicios externos: RevenueCat, para la suscripción, y Sentry, para los
+informes de errores. Ninguno recibe el contenido de la aplicación.</li>
 <li>La aplicación no tiene anuncios, no usa herramientas de analítica y no sigue lo que haces en ella.</li>
-<li>Los datos salen del teléfono solo cuando tú los envías, al compartir o exportar.</li>
+<li>Lo que escribes sale del teléfono solo cuando tú lo envías, al compartir o exportar. Cuando la
+aplicación tiene un error, se envía un informe técnico sin tus datos, que puedes desactivar en Ajustes.</li>
 </ul>
 
 <h2>Los datos que escribes tú</h2>
@@ -63,6 +64,26 @@ se rige por la política de la tienda: <a href="https://policies.google.com/priv
 <a href="https://www.apple.com/legal/privacy/">Apple</a>.</p>
 <p>La base legal es la ejecución del contrato de suscripción que aceptas al comprar.</p>
 
+<h2>Los informes de errores y Sentry</h2>
+<p>Cuando la aplicación tiene un error o se cierra de forma inesperada, envía un informe técnico a
+<a href="https://sentry.io/">Sentry</a> (Functional Software, Inc.), para que podamos encontrar y
+corregir el problema. Los informes se guardan en servidores de Sentry en la Unión Europea
+(Alemania). Un informe contiene:</p>
+<ul>
+<li>la traza del error: el tipo de error, el mensaje técnico y el lugar del código de la aplicación
+donde ocurrió;</li>
+<li>el modelo del teléfono y la versión de Android o iOS;</li>
+<li>la versión de la aplicación y si es una versión de prueba o publicada.</li>
+</ul>
+<p>El informe no contiene nada de lo que escribes en la aplicación (personas, mediciones, contactos,
+oraciones, agenda, perfil), ni capturas de pantalla, no sigue lo que haces en la aplicación y no
+lleva ningún identificador tuyo. Sentry trata los informes por cuenta nuestra; los datos viajan
+cifrados, por HTTPS. Los detalles están en la
+<a href="https://sentry.io/privacy/">política de privacidad de Sentry</a>.</p>
+<p>Los informes están activados por defecto. Los desactivas en «Más → Ajustes → Informes de
+errores», con efecto inmediato. La base jurídica es nuestro interés legítimo en que la aplicación
+funcione, y desactivarlos en Ajustes es tu derecho de oposición.</p>
+
 <h2>Permisos</h2>
 <ul>
 <li><strong>Contactos</strong> - solo cuando tocas importar un contacto en tu consulta. La aplicación lee
@@ -71,16 +92,19 @@ Si no lo permites, puedes escribir los datos a mano.</li>
 <li><strong>Notificaciones y alarmas</strong> - para los recordatorios de la agenda. Se programan en el
 teléfono y no pasan por ningún servidor.</li>
 <li><strong>Inicio del teléfono</strong> - para volver a programar los recordatorios después de reiniciar.</li>
-<li><strong>Internet</strong> - solo para comunicarse con RevenueCat y con la tienda.</li>
+<li><strong>Internet</strong> - solo para comunicarse con RevenueCat y con la tienda, y para enviar los informes de errores a Sentry.</li>
 </ul>
 <p>Cuando añades un evento al calendario, la aplicación abre el calendario del teléfono con los
 datos rellenados; lo guardas tú allí.</p>
 
 <h2>Cuando envías datos a otros</h2>
-<p>Puedes compartir un resultado (por correo, WhatsApp u otra aplicación) y exportar tus datos a un
+<p>Puedes compartir un resultado con la aplicación que elijas, después de ver exactamente el texto
+que se envía; el nombre de la persona va solo si lo marcas. También puedes exportar tus datos a un
 archivo <code>.numin</code>. En ambos casos tú eliges qué envías y a quién. Una vez enviados, los datos
-están en manos del destinatario y no podemos retirarlos. La exportación tiene una opción que quita
-los datos personales.</p>
+están en manos del destinatario y no podemos retirarlos. La exportación tiene la opción «Datos
+personales reducidos»: los nombres pasan a iniciales y el teléfono, el correo y la fecha de
+nacimiento no salen, pero las iniciales, las fechas, los valores y los textos que escribiste pueden
+ayudar a reconocer a la persona. El archivo no tiene cifrado propio.</p>
 
 <h2>Copia de seguridad</h2>
 <p>La aplicación no hace copias de seguridad automáticas y no pasa sus datos a otro teléfono. Si
@@ -90,17 +114,27 @@ exportación que haces tú desde «Más → Importar / Exportar», que forma par
 <h2>Cuánto tiempo se guardan y cómo borrarlos</h2>
 <ul>
 <li>Los datos de la aplicación están en tu teléfono hasta que los borras en la aplicación,
-desinstalas la aplicación o borras sus datos en los ajustes del teléfono.</li>
+desinstalas la aplicación o borras sus datos en los ajustes del teléfono. Una persona borrada de
+la Consulta se va junto con su historial, sus eventos y sus recordatorios.</li>
 <li>Los datos de la suscripción se guardan en RevenueCat el tiempo necesario para el registro de
 compras. Si quieres que se borren, escríbenos a la dirección de arriba con el número de pedido del
-correo de la tienda (en Google Play empieza por «GPA.»), para que encontremos el registro. Sin él no
-podemos saber qué identificador anónimo es el tuyo.</li>
+correo de la tienda (en Google Play empieza por «GPA.») o el código de suscripción de la aplicación
+(«Más → Legal → Tus solicitudes sobre los datos»), para que encontremos el registro. Sin uno de los
+dos no podemos saber qué identificador anónimo es el tuyo. El número de pedido sirve incluso después
+de desinstalar la aplicación. El borrado en RevenueCat no cancela la suscripción: la cancelas tú en
+la tienda.</li>
+<li>Los informes de errores se guardan en Sentry como máximo 90 días y luego se borran solos. No
+llevan ningún identificador tuyo, así que no podemos relacionarlos contigo.</li>
 </ul>
 
 <h2>Tus derechos</h2>
 <p>Tienes derecho a acceder a tus datos, rectificarlos o suprimirlos, a limitar su tratamiento y a
 oponerte a él. Para los datos que están solo en tu teléfono, los ejerces directamente en la
-aplicación. Para los de RevenueCat, escríbenos. Si no estás conforme con la respuesta, puedes
+aplicación, también en Free: allí el historial muestra las últimas 5 mediciones de cada persona, y
+las más antiguas se quedan en el teléfono y se borran con la persona. Para los de RevenueCat, escríbenos con el número de pedido o el código
+de suscripción; el botón de «Más → Legal → Tus solicitudes sobre los datos» abre un correo
+preparado. Respondemos en un mes como máximo; si la solicitud es compleja, el plazo puede
+ampliarse dos meses más y te explicamos por qué dentro del primer mes. Si no estás conforme con la respuesta, puedes
 reclamar ante la autoridad de protección de datos de tu país; en España es la AEPD
 (<a href="https://www.aepd.es/">aepd.es</a>) y en Rumanía la ANSPDCP
 (<a href="https://www.dataprotection.ro/">dataprotection.ro</a>).</p>
